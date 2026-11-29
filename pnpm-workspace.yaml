@@ -20,16 +20,16 @@ overrides:
 
 catalog:
   "@base-ui/react": 1.9.0
-  "@fumapress/tegami": 2.0.0
+  "@fumapress/tegami": 2.0.1
   "@tailwindcss/vite": 4.3.5
   "@types/mdx": 2.0.14
   "@types/node": 26.6.6
   "@types/react": 19.3.0
   "@types/react-dom": 19.3.0
-  fumadocs-core: 16.19.6
+  fumadocs-core: 16.19.7
   fumadocs-mdx: 15.6.4
-  fumadocs-ui: npm:@fumadocs/base-ui@16.19.6
-  fumapress: 2.0.2
+  fumadocs-ui: npm:@fumadocs/base-ui@16.19.7
+  fumapress: 2.0.3
   lucide-react: 1.77.0
   oxfmt: 0.79.0
   react: 19.3.1
