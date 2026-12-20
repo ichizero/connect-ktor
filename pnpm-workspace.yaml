@@ -26,9 +26,9 @@ catalog:
   "@types/node": 26.6.12
   "@types/react": 19.3.3
   "@types/react-dom": 19.3.0
-  fumadocs-core: 16.20.4
+  fumadocs-core: 16.20.5
   fumadocs-mdx: 15.6.6
-  fumadocs-ui: npm:@fumadocs/base-ui@16.20.4
+  fumadocs-ui: npm:@fumadocs/base-ui@16.20.5
   fumapress: 2.1.0
   lucide-react: 1.91.0
   oxfmt: 0.82.0
